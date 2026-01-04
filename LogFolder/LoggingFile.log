@@ -1,0 +1,1038 @@
+h2025-12-30 00:07:09,337 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 00:07:09,341 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 00:07:09,345 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 00:07:09,349 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 00:07:14,230 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 00:07:17,037 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 00:07:17,038 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 00:07:41,571 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-30 00:07:47,086 [wordconnectproject.WordConnectApp] INFO Game mode selected: 2 
+2025-12-30 00:07:50,865 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 2 
+2025-12-30 00:08:04,077 [wordconnectproject.WordConnectApp] INFO Game mode selected: 3 
+2025-12-30 00:08:04,077 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 00:08:05,600 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 00:08:07,143 [wordconnectproject.WordConnectApp] INFO User logged out 
+2025-12-30 00:08:07,143 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 00:29:52,618 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 00:29:52,623 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 00:29:53,332 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 00:29:53,335 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 00:30:08,492 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 00:30:10,908 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 00:30:10,909 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 00:30:13,700 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-30 00:30:14,839 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-30 09:31:50,461 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 09:31:50,479 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 09:31:51,060 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 09:31:51,062 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 09:31:57,540 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 09:32:00,867 [wordconnectproject.WordConnectApp] INFO User failed to sign In 
+2025-12-30 09:32:02,474 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 09:32:14,324 [wordconnectproject.WordConnectApp] INFO New user registration attempt 
+2025-12-30 09:32:18,005 [wordconnectproject.WordConnectApp] INFO User registered successfully 
+2025-12-30 09:32:18,005 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 09:32:22,030 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 09:32:25,163 [wordconnectproject.WordConnectApp] INFO User failed to sign In 
+2025-12-30 09:33:10,767 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 09:33:10,773 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 09:33:11,091 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 09:33:11,094 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 09:33:21,088 [wordconnectproject.WordConnectApp] INFO New user registration attempt 
+2025-12-30 09:33:23,744 [wordconnectproject.WordConnectApp] INFO User registered successfully 
+2025-12-30 09:33:23,745 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 09:36:58,658 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 09:36:58,663 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 09:36:58,959 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 09:36:58,961 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 09:37:09,198 [wordconnectproject.WordConnectApp] INFO New user registration attempt 
+2025-12-30 09:37:11,930 [wordconnectproject.WordConnectApp] INFO User registered successfully 
+2025-12-30 09:37:11,931 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 09:37:59,466 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 09:37:59,471 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 09:37:59,764 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 09:37:59,766 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 09:38:09,238 [wordconnectproject.WordConnectApp] INFO New user registration attempt 
+2025-12-30 09:38:12,176 [wordconnectproject.WordConnectApp] INFO User registered successfully 
+2025-12-30 09:38:12,177 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 09:38:15,363 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 09:38:18,911 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 09:38:18,923 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 09:38:27,117 [wordconnectproject.WordConnectApp] INFO User Viewed his profile 
+2025-12-30 09:38:27,117 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 09:42:13,160 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 09:42:13,165 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 09:42:13,484 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 09:42:13,486 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 09:42:17,863 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 09:42:20,400 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 09:43:42,122 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 09:43:42,126 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 09:43:42,426 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 09:43:42,429 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 09:43:49,642 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 09:43:52,362 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 09:43:52,376 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 09:43:55,485 [wordconnectproject.WordConnectApp] INFO User Viewed his profile 
+2025-12-30 09:43:55,486 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 09:59:30,568 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 09:59:30,572 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 09:59:30,871 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 09:59:30,873 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 09:59:36,617 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 09:59:39,274 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 09:59:39,284 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 09:59:42,402 [wordconnectproject.WordConnectApp] INFO User Viewed his profile 
+2025-12-30 09:59:42,402 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 09:59:48,941 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-30 09:59:53,232 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-30 10:00:46,687 [wordconnectproject.WordConnectApp] INFO Game completed 
+2025-12-30 10:00:46,687 [wordconnectproject.WordConnectApp] DEBUG User score updated 
+2025-12-30 10:00:53,004 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-30 10:01:00,558 [wordconnectproject.WordConnectApp] INFO Game mode selected: 2 
+2025-12-30 10:01:02,586 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-30 10:03:25,378 [wordconnectproject.WordConnectApp] INFO Game completed 
+2025-12-30 10:03:25,378 [wordconnectproject.WordConnectApp] DEBUG User score updated 
+2025-12-30 10:03:30,328 [wordconnectproject.WordConnectApp] INFO Game mode selected: 3 
+2025-12-30 10:03:30,329 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 10:03:31,851 [wordconnectproject.WordConnectApp] INFO User Viewed his profile 
+2025-12-30 10:03:31,851 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 10:03:36,077 [wordconnectproject.WordConnectApp] INFO User logged out 
+2025-12-30 10:03:36,078 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 10:03:39,225 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 10:03:41,874 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 10:03:41,885 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 10:03:45,461 [wordconnectproject.WordConnectApp] INFO User Viewed his profile 
+2025-12-30 10:03:45,461 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 10:04:11,734 [wordconnectproject.WordConnectApp] INFO User logged out 
+2025-12-30 10:04:11,734 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 10:04:13,875 [wordconnectproject.WordConnectApp] INFO WordConnect application terminated 
+2025-12-30 10:04:17,646 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 10:04:17,651 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 10:04:17,956 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 10:04:17,959 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 10:04:28,279 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 10:04:31,084 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 10:04:31,096 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 10:04:32,880 [wordconnectproject.WordConnectApp] INFO User Viewed his profile 
+2025-12-30 10:04:32,881 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 10:06:13,966 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 10:06:13,971 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 10:06:14,263 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 10:06:14,266 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 10:06:17,032 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 10:06:19,732 [wordconnectproject.WordConnectApp] INFO User failed to sign In 
+2025-12-30 10:06:23,335 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 10:06:25,829 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 10:06:29,307 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 10:06:29,322 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 10:06:30,833 [wordconnectproject.WordConnectApp] INFO User Viewed his profile 
+2025-12-30 10:06:30,833 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 10:32:11,993 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 10:32:11,998 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 10:32:12,289 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 10:32:12,291 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 11:42:22,351 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 11:42:22,367 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 11:42:23,089 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 11:42:23,095 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 11:42:39,961 [wordconnectproject.WordConnectApp] INFO New user registration attempt 
+2025-12-30 11:42:42,502 [wordconnectproject.WordConnectApp] INFO User registered successfully 
+2025-12-30 11:42:42,502 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 11:42:49,925 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 11:42:54,411 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 11:42:54,421 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 11:42:59,074 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-30 11:43:01,620 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-30 11:43:05,817 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-30 11:44:17,521 [wordconnectproject.WordConnectApp] INFO Game completed 
+2025-12-30 11:44:17,522 [wordconnectproject.WordConnectApp] DEBUG User score updated 
+2025-12-30 11:44:20,326 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-30 11:44:22,832 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-30 11:45:02,659 [wordconnectproject.WordConnectApp] INFO Game completed 
+2025-12-30 11:45:02,660 [wordconnectproject.WordConnectApp] DEBUG User score updated 
+2025-12-30 11:46:51,128 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-30 11:47:08,168 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-30 11:49:47,523 [wordconnectproject.WordConnectApp] INFO Game completed 
+2025-12-30 11:49:47,523 [wordconnectproject.WordConnectApp] DEBUG User score updated 
+2025-12-30 11:50:14,062 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-30 11:50:26,582 [wordconnectproject.WordConnectApp] INFO Game mode selected: 3 
+2025-12-30 11:50:26,582 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 11:50:30,538 [wordconnectproject.WordConnectApp] INFO User logged out 
+2025-12-30 11:50:30,538 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 11:51:01,738 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 11:51:04,592 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 11:51:04,595 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 11:51:11,172 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-30 11:51:12,229 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-30 11:52:03,855 [wordconnectproject.WordConnectApp] INFO Game completed 
+2025-12-30 11:52:03,855 [wordconnectproject.WordConnectApp] DEBUG User score updated 
+2025-12-30 12:03:58,990 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 12:03:58,997 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 12:03:59,448 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 12:03:59,452 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 12:04:07,146 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 12:04:09,814 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 12:04:09,818 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 12:04:11,860 [wordconnectproject.WordConnectApp] INFO User Viewed his profile 
+2025-12-30 12:04:11,860 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 12:04:14,118 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-30 12:04:16,986 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-30 12:04:44,815 [wordconnectproject.WordConnectApp] INFO Game completed 
+2025-12-30 12:04:44,815 [wordconnectproject.WordConnectApp] DEBUG User score updated 
+2025-12-30 12:04:48,157 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-30 12:05:35,046 [wordconnectproject.WordConnectApp] INFO Game completed 
+2025-12-30 12:05:35,047 [wordconnectproject.WordConnectApp] DEBUG User score updated 
+2025-12-30 12:05:38,654 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-30 12:05:52,030 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-30 12:05:56,372 [wordconnectproject.WordConnectApp] INFO Game completed 
+2025-12-30 12:05:56,372 [wordconnectproject.WordConnectApp] DEBUG User score updated 
+2025-12-30 12:06:02,583 [wordconnectproject.WordConnectApp] INFO Game mode selected: 3 
+2025-12-30 12:06:02,583 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 12:06:04,793 [wordconnectproject.WordConnectApp] INFO User logged out 
+2025-12-30 12:06:04,793 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 12:06:08,924 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 12:06:11,626 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 12:06:11,638 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 12:06:14,393 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-30 12:06:15,138 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-30 12:06:46,847 [wordconnectproject.WordConnectApp] INFO Game completed 
+2025-12-30 12:06:46,847 [wordconnectproject.WordConnectApp] DEBUG User score updated 
+2025-12-30 12:06:49,517 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-30 12:17:59,471 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 12:17:59,480 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 12:18:14,338 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 12:18:14,347 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 12:18:14,766 [wordconnectproject.databaseManager] INFO created connection... 
+2025-12-30 12:18:14,865 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 12:18:14,870 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 12:18:29,138 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 12:18:31,228 [wordconnectproject.WordConnectApp] INFO User failed to sign In 
+2025-12-30 12:18:37,634 [wordconnectproject.WordConnectApp] INFO Password reset requested 
+2025-12-30 12:18:37,637 [wordconnectproject.WordConnectApp] WARN Password reset failed. Email not found 
+2025-12-30 12:18:37,637 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 12:18:41,771 [wordconnectproject.WordConnectApp] WARN Invalid menu input entered (non-numeric value) 
+2025-12-30 12:18:44,196 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 12:19:02,263 [wordconnectproject.WordConnectApp] INFO New user registration attempt 
+2025-12-30 13:57:48,170 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 13:57:48,176 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 13:57:48,458 [wordconnectproject.databaseManager] INFO Connection Created 
+2025-12-30 13:57:48,535 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 13:57:48,538 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 13:57:52,145 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 13:57:55,288 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 13:57:55,296 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 13:57:57,571 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-30 13:58:00,399 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-30 14:03:29,259 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-30 14:03:35,383 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 14:03:35,389 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 14:03:35,645 [wordconnectproject.databaseManager] INFO Connection Created 
+2025-12-30 14:03:35,704 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 14:03:35,708 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 14:03:40,303 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 14:03:45,190 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 14:03:45,193 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 14:03:49,847 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-30 14:03:51,671 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-30 16:22:15,521 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 16:22:15,526 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 16:22:15,762 [wordconnectproject.databaseManager] INFO Connection Created 
+2025-12-30 16:22:15,827 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 16:22:15,829 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 16:47:29,215 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 16:47:29,222 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 16:47:29,572 [wordconnectproject.databaseManager] INFO Connection Created 
+2025-12-30 16:47:29,705 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 16:47:29,710 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 16:48:03,542 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 16:48:03,548 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 16:48:03,912 [wordconnectproject.databaseManager] INFO Connection Created 
+2025-12-30 16:48:04,011 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 16:48:04,015 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 16:48:25,099 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 16:48:25,106 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 16:48:25,470 [wordconnectproject.databaseManager] INFO Connection Created 
+2025-12-30 16:48:25,565 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 16:48:25,569 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 16:48:35,444 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 16:48:35,453 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 16:48:35,868 [wordconnectproject.databaseManager] INFO Connection Created 
+2025-12-30 16:48:35,964 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 16:48:35,968 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 16:51:53,238 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 16:51:53,246 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 16:51:53,633 [wordconnectproject.databaseManager] INFO Connection Created 
+2025-12-30 16:51:53,734 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 16:51:53,739 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 17:49:39,984 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 17:49:39,990 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 17:49:40,329 [wordconnectproject.databaseManager] INFO Connection Created 
+2025-12-30 17:49:40,418 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 17:49:40,422 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 19:09:05,206 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 19:09:05,215 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 19:09:05,607 [wordconnectproject.databaseManager] INFO Connection Created 
+2025-12-30 19:09:05,710 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 19:09:05,714 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 23:18:56,787 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 23:18:56,792 [wordconnectproject.WordConnectApp] INFO Data folders and files initialized 
+2025-12-30 23:18:57,052 [wordconnectproject.DatabaseManager] INFO Connection created 
+2025-12-30 23:18:57,147 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 23:18:57,150 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 23:25:07,906 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 23:25:08,163 [wordconnectproject.DatabaseManager] INFO Connection created 
+2025-12-30 23:25:08,253 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 23:25:08,256 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 23:47:41,121 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 23:47:41,352 [wordconnectproject.DatabaseManager] INFO Connection created 
+2025-12-30 23:47:41,454 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 23:47:41,457 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 23:50:48,907 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-30 23:50:49,153 [wordconnectproject.DatabaseManager] INFO Connection created 
+2025-12-30 23:50:49,254 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-30 23:50:49,257 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 23:51:03,854 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-30 23:51:06,532 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-30 23:51:06,539 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 23:51:08,729 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-30 23:51:09,266 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-30 23:51:31,492 [wordconnectproject.WordConnectApp] INFO Game completed 
+2025-12-30 23:51:31,492 [wordconnectproject.WordConnectApp] DEBUG User score updated 
+2025-12-30 23:51:51,059 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-30 23:52:00,157 [wordconnectproject.WordConnectApp] INFO Game mode selected: 3 
+2025-12-30 23:52:00,158 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-30 23:52:03,101 [wordconnectproject.WordConnectApp] INFO User logged out 
+2025-12-30 23:52:03,101 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-30 23:52:04,687 [wordconnectproject.WordConnectApp] INFO WordConnect application terminated 
+2025-12-31 00:36:58,442 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 00:36:58,698 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 00:36:58,798 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 00:36:58,798 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 10:15:42,961 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 10:15:43,201 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 10:15:43,306 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 10:15:43,306 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 10:15:48,144 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 10:15:50,826 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-31 10:15:50,834 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 10:15:54,187 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-31 10:15:55,192 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-31 10:15:56,774 [wordconnectproject.WordConnectApp] INFO Game completed 
+2025-12-31 10:16:03,805 [wordconnectproject.WordConnectApp] INFO Game mode selected: 2 
+2025-12-31 10:16:04,624 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-31 10:16:05,926 [wordconnectproject.WordConnectApp] INFO Game completed 
+2025-12-31 10:16:26,107 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-31 10:20:11,958 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 10:20:12,187 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 10:20:12,288 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 10:20:12,288 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 10:31:20,450 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 10:31:20,814 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 10:31:20,985 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 10:31:20,985 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 10:33:49,647 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 10:33:50,000 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 10:33:50,147 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 10:33:50,147 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 10:34:35,004 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 10:34:35,452 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 10:34:35,604 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 10:34:35,605 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 10:34:55,486 [wordconnectproject.WordConnectApp] INFO New user registration attempt 
+2025-12-31 10:34:59,489 [wordconnectproject.DataManager] ERROR Incorrect string value: '\xE1 \x10\x01\xA5R...' for column 'password' at row 1 
+2025-12-31 10:34:59,490 [wordconnectproject.WordConnectApp] INFO User registered successfully 
+2025-12-31 10:34:59,490 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 10:44:45,781 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 10:44:46,158 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 10:44:46,321 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 10:44:46,321 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 10:44:52,645 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 10:44:54,303 [wordconnectproject.WordConnectApp] INFO User failed to sign In 
+2025-12-31 10:45:01,914 [wordconnectproject.WordConnectApp] INFO Password reset requested 
+2025-12-31 10:45:06,386 [wordconnectproject.WordConnectApp] INFO Password reset successful 
+2025-12-31 10:45:06,386 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 10:45:20,362 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 10:45:21,539 [wordconnectproject.WordConnectApp] INFO User failed to sign In 
+2025-12-31 10:45:30,895 [wordconnectproject.WordConnectApp] INFO Password reset requested 
+2025-12-31 10:45:30,906 [wordconnectproject.WordConnectApp] WARN Password reset failed. Email not found 
+2025-12-31 10:45:30,906 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 10:45:46,393 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 10:45:47,451 [wordconnectproject.WordConnectApp] INFO User failed to sign In 
+2025-12-31 10:46:00,562 [wordconnectproject.WordConnectApp] INFO Password reset requested 
+2025-12-31 10:46:06,617 [wordconnectproject.WordConnectApp] INFO Password reset successful 
+2025-12-31 10:46:06,617 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 10:47:35,679 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 10:47:38,549 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-31 10:47:38,562 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 10:48:17,162 [wordconnectproject.WordConnectApp] INFO User logged out 
+2025-12-31 10:48:17,162 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 10:48:29,629 [wordconnectproject.WordConnectApp] INFO New user registration attempt 
+2025-12-31 10:48:34,911 [wordconnectproject.WordConnectApp] INFO User registered successfully 
+2025-12-31 10:48:34,911 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 10:48:40,086 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 10:48:45,738 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-31 10:48:45,751 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 10:49:03,204 [wordconnectproject.WordConnectApp] INFO User Viewed his profile 
+2025-12-31 10:49:03,204 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 10:52:54,491 [wordconnectproject.WordConnectApp] INFO Game mode selected: 22 
+2025-12-31 10:52:56,096 [wordconnectproject.WordConnectApp] INFO Game mode selected: 2 
+2025-12-31 10:53:22,863 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 2 
+2025-12-31 10:55:00,942 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-31 10:55:07,718 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 10:55:10,033 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 10:55:13,907 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 10:55:21,572 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 10:55:23,882 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 10:55:25,603 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-31 10:55:33,081 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 10:55:38,866 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 10:55:39,960 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-31 10:56:50,650 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 10:56:58,172 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 10:57:00,202 [wordconnectproject.WordConnectApp] INFO High Score viewed for game mode: 2 
+2025-12-31 10:57:09,392 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-31 10:57:21,363 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 10:57:21,899 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-31 10:57:32,260 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 10:57:33,754 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-31 10:57:40,633 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 10:57:43,851 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 10:57:46,532 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 10:57:54,038 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:01:21,975 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 11:01:22,356 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 11:01:22,503 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 11:01:22,504 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 11:01:27,229 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 11:01:31,351 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-31 11:01:31,360 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 11:01:33,893 [wordconnectproject.WordConnectApp] INFO Game mode selected: 2 
+2025-12-31 11:01:35,501 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-31 11:01:37,721 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:01:42,768 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:01:47,406 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:01:51,239 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:01:55,099 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 11:01:56,778 [wordconnectproject.WordConnectApp] INFO High Score viewed for game mode: 2 
+2025-12-31 11:01:59,390 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 2 
+2025-12-31 11:02:50,245 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 11:02:50,563 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 11:02:50,700 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 11:02:50,700 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 11:02:56,476 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 11:02:59,237 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-31 11:02:59,245 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 11:03:02,394 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-31 11:03:06,396 [wordconnectproject.WordConnectApp] INFO Game mode selected: 2 
+2025-12-31 11:03:10,031 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-31 11:03:13,724 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 11:03:15,323 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 2 
+2025-12-31 11:03:23,922 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-31 11:03:26,049 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-31 11:03:31,522 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-31 11:03:36,369 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 11:03:39,139 [wordconnectproject.WordConnectApp] INFO Game mode selected: 2 
+2025-12-31 11:03:40,371 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-31 11:03:43,620 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 11:03:47,342 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 2 
+2025-12-31 11:08:18,712 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-31 11:08:21,458 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-31 11:08:23,657 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:08:32,719 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:08:36,056 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:08:42,189 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:09:50,435 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 11:09:50,786 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 11:09:50,936 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 11:09:50,936 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 11:10:03,672 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 11:10:09,149 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 11:10:09,486 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 11:10:09,628 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 11:10:09,629 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 11:10:13,099 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 11:10:16,251 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-31 11:10:16,266 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 11:10:18,595 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-31 11:10:19,658 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-31 11:10:22,094 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:10:24,802 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:10:28,943 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:10:34,361 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:10:39,012 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:10:43,310 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:10:45,007 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 11:10:47,205 [wordconnectproject.WordConnectApp] INFO High Score viewed for game mode: 1 
+2025-12-31 11:10:55,261 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-31 11:13:52,348 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-31 11:14:36,596 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 11:14:36,921 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 11:14:37,067 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 11:14:37,067 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 11:14:40,120 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 11:14:42,700 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-31 11:14:42,716 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 11:14:44,355 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-31 11:14:47,395 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-31 11:15:06,012 [wordconnectproject.WordConnectApp] INFO Game mode selected: 2 
+2025-12-31 11:15:07,414 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 2 
+2025-12-31 11:15:19,928 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 11:15:20,245 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 11:15:20,381 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 11:15:20,382 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 11:15:32,752 [wordconnectproject.WordConnectApp] WARN Invalid menu input entered (non-numeric value) 
+2025-12-31 11:15:40,499 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 11:15:52,335 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 11:15:54,817 [wordconnectproject.WordConnectApp] INFO User failed to sign In 
+2025-12-31 11:16:05,752 [wordconnectproject.WordConnectApp] INFO Password reset requested 
+2025-12-31 11:16:05,754 [wordconnectproject.WordConnectApp] WARN Password reset failed. Email not found 
+2025-12-31 11:16:05,755 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 11:16:38,996 [wordconnectproject.WordConnectApp] INFO New user registration attempt 
+2025-12-31 11:16:47,819 [wordconnectproject.WordConnectApp] INFO User registered successfully 
+2025-12-31 11:16:47,819 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 11:16:54,423 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 11:16:57,950 [wordconnectproject.WordConnectApp] INFO User failed to sign In 
+2025-12-31 11:17:26,742 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 11:17:43,892 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 11:17:45,781 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-31 11:17:45,797 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 11:19:10,215 [wordconnectproject.WordConnectApp] INFO Game mode selected: 2 
+2025-12-31 11:19:13,586 [wordconnectproject.WordConnectApp] INFO High Score viewed for game mode: 2 
+2025-12-31 11:19:30,235 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 2 
+2025-12-31 11:19:38,287 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-31 11:19:59,599 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:20:10,268 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:20:12,928 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 11:20:19,198 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 2 
+2025-12-31 11:20:25,456 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-31 11:20:31,219 [wordconnectproject.WordConnectApp] INFO High Score viewed for game mode: 1 
+2025-12-31 11:20:47,889 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-31 11:20:54,151 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-31 11:20:56,604 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:21:07,406 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:21:12,559 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:21:16,541 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:21:22,803 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:21:27,516 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:21:32,374 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:21:37,482 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:21:40,546 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:21:43,454 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:21:45,701 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:21:48,112 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:21:53,932 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:21:57,420 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:22:00,085 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:22:03,994 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:22:06,025 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:22:08,501 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:22:10,557 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:22:13,024 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:22:15,646 [wordconnectproject.Game] INFO Use Forcefully Exited 
+2025-12-31 11:22:15,646 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 11:22:25,214 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-31 11:24:57,896 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-31 11:25:03,707 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 11:25:04,081 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 11:25:04,233 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 11:25:04,234 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 11:25:08,771 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 11:25:11,952 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-31 11:25:11,959 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 11:25:13,902 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-31 11:25:15,706 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 1 
+2025-12-31 11:25:21,547 [wordconnectproject.WordConnectApp] INFO Game mode selected: 2 
+2025-12-31 11:25:23,802 [wordconnectproject.WordConnectApp] DEBUG Leaderboard viewed for game mode: 2 
+2025-12-31 11:36:09,915 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-31 11:36:11,255 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 11:36:14,355 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 2 
+2025-12-31 11:36:15,595 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 11:38:06,046 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 11:38:06,476 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 11:38:06,659 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 11:38:06,659 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 11:38:09,383 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 11:38:09,798 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 11:38:09,950 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 11:38:09,950 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 11:38:12,755 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 11:38:15,460 [wordconnectproject.WordConnectApp] INFO User logged in successfully 
+2025-12-31 11:38:15,465 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 11:38:17,505 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-31 11:38:18,857 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-31 11:38:20,013 [wordconnectproject.Game] INFO User Forcefully Exited 
+2025-12-31 11:38:20,013 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 11:38:20,751 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-31 11:38:21,281 [wordconnectproject.Game] INFO User Forcefully Exited 
+2025-12-31 11:38:21,281 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 11:38:21,804 [wordconnectproject.WordConnectApp] INFO Game started. Mode: 1 
+2025-12-31 11:38:22,356 [wordconnectproject.Game] INFO User Forcefully Exited 
+2025-12-31 11:38:22,357 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 12:09:27,705 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 12:09:28,128 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 12:09:28,305 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 12:09:28,306 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 12:26:06,679 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 12:26:07,078 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 12:26:07,228 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 12:26:07,229 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 12:56:10,961 [wordconnectproject.WordConnectApp] wordconnectproject.WordConnectApp:15 INFO WordConnect application started 
+2025-12-31 12:56:11,348 [wordconnectproject.DatabaseConnector] wordconnectproject.DatabaseConnector:24 INFO Connection created 
+2025-12-31 12:56:11,517 [wordconnectproject.WordConnectApp] wordconnectproject.WordConnectApp:22 INFO Word repository loaded successfully 
+2025-12-31 12:56:11,517 [wordconnectproject.WordConnectApp] wordconnectproject.WordConnectApp:38 DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 12:56:14,339 [wordconnectproject.WordConnectApp] wordconnectproject.WordConnectApp:65 INFO User attempting to sign In 
+2025-12-31 12:56:17,894 [wordconnectproject.WordConnectApp] wordconnectproject.WordConnectApp:223 DEBUG User entered main game menu 
+2025-12-31 13:47:55,286 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 13:47:55,540 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 13:47:55,640 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 13:47:55,640 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 13:48:00,407 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 13:48:02,944 [wordconnectproject.WordConnectApp] INFO User signed in successfully. UserID: 1 
+2025-12-31 13:48:02,944 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 13:49:44,360 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 13:49:44,600 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 13:49:44,701 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 13:49:44,702 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 13:49:46,865 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 13:49:47,107 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 13:49:47,214 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 13:49:47,215 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 13:49:50,353 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 13:49:57,433 [wordconnectproject.WordConnectApp] INFO User signed in successfully. UserID: 1 
+2025-12-31 13:49:57,433 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 13:50:51,153 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 13:50:51,387 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 13:50:51,490 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 13:50:51,490 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 13:50:56,334 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 13:50:59,739 [wordconnectproject.WordConnectApp] INFO User signed in successfully. UserID: 2 
+2025-12-31 13:50:59,739 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 13:51:32,505 [wordconnectproject.WordConnectApp] INFO User logged out. UserID: {}2 
+2025-12-31 13:51:32,506 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 13:52:30,039 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 13:52:30,265 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 13:52:30,368 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 13:52:30,368 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 13:52:36,042 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 13:52:39,319 [wordconnectproject.WordConnectApp] INFO User signed in successfully. UserID: 1 
+2025-12-31 13:52:39,319 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 13:52:43,510 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-31 13:52:44,429 [wordconnectproject.WordConnectApp] INFO High Score viewed for game mode: 1 
+2025-12-31 13:52:47,339 [wordconnectproject.WordConnectApp] INFO Game mode selected: 2 
+2025-12-31 13:52:49,906 [wordconnectproject.WordConnectApp] INFO High Score viewed for game mode: 2 
+2025-12-31 13:52:54,873 [wordconnectproject.WordConnectApp] INFO Game mode selected: 3 
+2025-12-31 13:52:54,874 [wordconnectproject.WordConnectApp] DEBUG User entered main game menu 
+2025-12-31 13:52:57,029 [wordconnectproject.WordConnectApp] INFO User logged out. UserID: 1 
+2025-12-31 13:52:57,030 [wordconnectproject.WordConnectApp] DEBUG Displaying Sign In / Sign Up menu 
+2025-12-31 13:53:01,654 [wordconnectproject.WordConnectApp] INFO WordConnect application terminated 
+0031 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+0031 [wordconnectproject.DatabaseConnector] INFO Connection created 
+0031 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+0031 [wordconnectproject.WordConnectApp] INFO Displaying Sign In / Sign Up menu 
+0031 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+31-01-2025 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+31-01-2025 [wordconnectproject.DatabaseConnector] INFO Connection created 
+31-01-2025 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+31-01-2025 [wordconnectproject.WordConnectApp] INFO Displaying Sign In / Sign Up menu 
+31-03-2025 16:12 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+31-03-2025 16:12 [wordconnectproject.DatabaseConnector] INFO Connection created 
+31-03-2025 16:12 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+31-03-2025 16:12 [wordconnectproject.WordConnectApp] INFO Displaying Sign In / Sign Up menu 
+2025-12-31 17:28:07,093 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 17:28:07,342 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 17:28:07,429 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 17:28:07,429 [wordconnectproject.WordConnectApp] INFO Displaying Sign In / Sign Up menu 
+2025-12-31 17:28:40,468 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 17:28:40,735 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 17:28:40,818 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 17:28:40,818 [wordconnectproject.WordConnectApp] INFO Displaying Sign In / Sign Up menu 
+2025-12-31 17:32:46,137 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2025-12-31 17:32:46,394 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2025-12-31 17:32:46,480 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2025-12-31 17:32:46,480 [wordconnectproject.WordConnectApp] INFO Displaying Sign In / Sign Up menu 
+2025-12-31 17:33:01,792 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2025-12-31 17:33:05,478 [wordconnectproject.WordConnectApp] INFO User signed in successfully. UserID: 1 
+2025-12-31 17:33:05,478 [wordconnectproject.WordConnectApp] INFO User entered main game menu 
+2025-12-31 17:45:41,346 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2025-12-31 17:45:50,349 [wordconnectproject.WordConnectApp] INFO High Score viewed for game mode: 1 
+2025-12-31 17:45:51,497 [wordconnectproject.WordConnectApp] INFO Leaderboard viewed for game mode: 1 
+2025-12-31 17:49:19,942 [wordconnectproject.Game] INFO Missing Letter Game Started 
+2025-12-31 17:49:19,950 [wordconnectproject.Game] INFO Question is printed 
+2025-12-31 17:49:29,874 [wordconnectproject.Game] INFO User Answer: pet 
+2025-12-31 17:49:29,875 [wordconnectproject.Game] INFO User guessed the correct word 
+2025-12-31 17:49:29,875 [wordconnectproject.Game] INFO Question is printed 
+2025-12-31 17:49:43,741 [wordconnectproject.Game] INFO User Answer: nnd 
+2025-12-31 17:49:43,744 [wordconnectproject.Game] INFO User guessed an wrong word 
+2025-12-31 17:49:43,744 [wordconnectproject.Game] INFO Question is printed 
+2025-12-31 17:49:51,310 [wordconnectproject.Game] INFO User Answer: abc 
+2025-12-31 17:49:51,311 [wordconnectproject.Game] TRACE User answer does not belong to the question 
+2025-12-31 17:49:59,955 [wordconnectproject.Game] INFO User Answer: hi 
+2025-12-31 17:49:59,955 [wordconnectproject.Game] TRACE User answer is not match the questions length 
+2025-12-31 17:50:06,863 [wordconnectproject.Game] INFO User Answer: hoy 
+2025-12-31 17:50:06,864 [wordconnectproject.Game] INFO User guessed the correct word 
+2025-12-31 17:50:06,864 [wordconnectproject.Game] INFO Question is printed 
+2025-12-31 17:52:10,582 [wordconnectproject.Game] INFO User Answer: 3 
+2025-12-31 17:52:10,582 [wordconnectproject.Game] INFO User Forcefully Exited 
+2025-12-31 17:52:10,582 [wordconnectproject.Game] INFO Game completed 
+2025-12-31 17:52:10,618 [wordconnectproject.Game] WARN User Score: 600 (Updated) 
+2026-01-02 14:10:41,324 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2026-01-02 14:10:41,997 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2026-01-02 14:10:42,175 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2026-01-02 14:10:42,175 [wordconnectproject.WordConnectApp] INFO Displaying Sign In / Sign Up menu 
+2026-01-02 14:10:42,513 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2026-01-02 14:10:42,865 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2026-01-02 14:10:42,994 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2026-01-02 14:10:42,995 [wordconnectproject.WordConnectApp] INFO Displaying Sign In / Sign Up menu 
+2026-01-02 14:18:46,585 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2026-01-02 14:18:47,034 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2026-01-02 14:18:47,179 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2026-01-02 14:18:47,179 [wordconnectproject.WordConnectApp] INFO Displaying Sign In / Sign Up menu 
+2026-01-02 14:22:07,684 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2026-01-02 14:22:08,092 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2026-01-02 14:22:08,228 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2026-01-02 14:22:08,229 [wordconnectproject.WordConnectApp] INFO Displaying Sign In / Sign Up menu 
+2026-01-02 14:22:24,775 [wordconnectproject.WordConnectApp] INFO New user registration attempt 
+2026-01-02 14:22:34,420 [wordconnectproject.WordConnectApp] INFO User registered successfully 
+2026-01-02 14:22:34,421 [wordconnectproject.WordConnectApp] INFO Displaying Sign In / Sign Up menu 
+2026-01-02 14:22:44,032 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2026-01-02 14:22:46,300 [wordconnectproject.WordConnectApp] INFO User failed to sign In 
+2026-01-02 14:22:55,899 [wordconnectproject.WordConnectApp] INFO Password reset requested 
+2026-01-02 14:23:00,403 [wordconnectproject.WordConnectApp] INFO Password reset successful 
+2026-01-02 14:23:00,404 [wordconnectproject.WordConnectApp] INFO Displaying Sign In / Sign Up menu 
+2026-01-02 14:23:05,801 [wordconnectproject.WordConnectApp] INFO User attempting to sign In 
+2026-01-02 14:23:11,323 [wordconnectproject.WordConnectApp] INFO User signed in successfully. UserID: 6 
+2026-01-02 14:23:11,323 [wordconnectproject.WordConnectApp] INFO User entered main game menu 
+2026-01-02 14:23:15,092 [wordconnectproject.WordConnectApp] INFO User Viewed his profile 
+2026-01-02 14:23:15,092 [wordconnectproject.WordConnectApp] INFO User entered main game menu 
+2026-01-02 14:23:16,259 [wordconnectproject.WordConnectApp] INFO User entered games menu 
+2026-01-02 14:23:17,632 [wordconnectproject.WordConnectApp] INFO Game mode selected: 1 
+2026-01-02 14:23:17,632 [wordconnectproject.WordConnectApp] INFO Find Missing Letter menu displayed 
+2026-01-02 14:23:18,734 [wordconnectproject.WordConnectApp] INFO High Score viewed for game mode: 1 
+2026-01-02 14:23:18,735 [wordconnectproject.WordConnectApp] INFO Find Missing Letter menu displayed 
+2026-01-02 14:23:21,787 [wordconnectproject.WordConnectApp] INFO Leaderboard viewed for game mode: 1 
+2026-01-02 14:23:21,787 [wordconnectproject.WordConnectApp] INFO Find Missing Letter menu displayed 
+2026-01-02 14:23:24,229 [wordconnectproject.WordConnectApp] INFO Game mode selected: 2 
+2026-01-02 14:23:24,230 [wordconnectproject.WordConnectApp] INFO Scrabble game menu 
+2026-01-02 14:23:25,189 [wordconnectproject.WordConnectApp] INFO High Score viewed for game mode: 2 
+2026-01-02 14:23:25,189 [wordconnectproject.WordConnectApp] INFO Scrabble game menu 
+2026-01-02 14:23:26,800 [wordconnectproject.WordConnectApp] INFO Leaderboard viewed for game mode: 2 
+2026-01-02 14:23:26,800 [wordconnectproject.WordConnectApp] INFO Scrabble game menu 
+2026-01-02 16:50:41,463 [wordconnectproject.WordConnectApp] userId:%{userId:-guest} INFO WordConnect application started 
+2026-01-02 16:50:41,683 [wordconnectproject.DatabaseConnector] userId:%{userId:-guest} INFO Connection created 
+2026-01-02 16:50:41,781 [wordconnectproject.WordConnectApp] userId:%{userId:-guest} INFO Word repository loaded successfully 
+2026-01-02 16:50:41,782 [wordconnectproject.WordConnectApp] userId:%{userId:-guest} INFO Displaying Sign In / Sign Up menu 
+2026-01-02 16:50:56,072 [wordconnectproject.WordConnectApp] userId:%{userId:-guest} INFO WordConnect application started 
+2026-01-02 16:50:56,288 [wordconnectproject.DatabaseConnector] userId:%{userId:-guest} INFO Connection created 
+2026-01-02 16:50:56,385 [wordconnectproject.WordConnectApp] userId:%{userId:-guest} INFO Word repository loaded successfully 
+2026-01-02 16:50:56,385 [wordconnectproject.WordConnectApp] userId:%{userId:-guest} INFO Displaying Sign In / Sign Up menu 
+2026-01-02 16:51:00,725 [wordconnectproject.WordConnectApp] userId:%{userId:-guest} INFO User attempting to sign In 
+2026-01-02 16:51:04,629 [wordconnectproject.WordConnectApp] userId:%{userId:-guest} INFO User signed in successfully 
+2026-01-02 16:51:04,629 [wordconnectproject.WordConnectApp] userId:%{userId:-guest} INFO User entered main game menu 
+2026-01-02 16:51:16,500 [wordconnectproject.WordConnectApp] userId:%{userId:-guest} INFO User entered games menu 
+2026-01-02 16:51:58,434 [wordconnectproject.WordConnectApp] INFO WordConnect application started 
+2026-01-02 16:51:58,663 [wordconnectproject.DatabaseConnector] INFO Connection created 
+2026-01-02 16:51:58,764 [wordconnectproject.WordConnectApp] INFO Word repository loaded successfully 
+2026-01-02 16:51:58,764 [wordconnectproject.WordConnectApp] INFO Displaying Sign In / Sign Up menu 
+2026-01-02 16:54:45,084 [wordconnectproject.WordConnectApp] userId= INFO WordConnect application started 
+2026-01-02 16:54:45,302 [wordconnectproject.DatabaseConnector] userId= INFO Connection created 
+2026-01-02 16:54:45,400 [wordconnectproject.WordConnectApp] userId= INFO Word repository loaded successfully 
+2026-01-02 16:54:45,400 [wordconnectproject.WordConnectApp] userId= INFO Displaying Sign In / Sign Up menu 
+2026-01-02 16:54:49,912 [wordconnectproject.WordConnectApp] userId= INFO User attempting to sign In 
+2026-01-02 16:54:53,099 [wordconnectproject.WordConnectApp] userId= INFO User signed in successfully 
+2026-01-02 16:54:53,099 [wordconnectproject.WordConnectApp] userId= INFO User entered main game menu 
+2026-01-02 16:54:54,408 [wordconnectproject.WordConnectApp] userId= INFO User entered games menu 
+2026-01-02 16:54:55,483 [wordconnectproject.WordConnectApp] userId= INFO Game mode selected: 2 
+2026-01-02 16:54:55,484 [wordconnectproject.WordConnectApp] userId= INFO Scrabble game menu displayed 
+2026-01-02 16:54:58,916 [wordconnectproject.WordConnectApp] userId= INFO Game mode selected: 2 
+2026-01-02 16:54:58,917 [wordconnectproject.WordConnectApp] userId= INFO Scrabble game menu displayed 
+2026-01-02 16:55:00,889 [wordconnectproject.WordConnectApp] userId= INFO Leaderboard viewed for game mode: 2 
+2026-01-02 16:55:00,889 [wordconnectproject.WordConnectApp] userId= INFO Scrabble game menu displayed 
+2026-01-02 17:00:53,426 [wordconnectproject.WordConnectApp] userId= INFO WordConnect application started 
+2026-01-02 17:00:53,640 [wordconnectproject.DatabaseConnector] userId= INFO Connection created 
+2026-01-02 17:00:53,741 [wordconnectproject.WordConnectApp] userId= INFO Word repository loaded successfully 
+2026-01-02 17:00:53,741 [wordconnectproject.WordConnectApp] userId= INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:00:58,421 [wordconnectproject.WordConnectApp] userId= INFO User attempting to sign In 
+2026-01-02 17:01:01,267 [wordconnectproject.WordConnectApp] userId= INFO User failed to sign In 
+2026-01-02 17:01:04,063 [wordconnectproject.WordConnectApp] userId= INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:01:07,350 [wordconnectproject.WordConnectApp] userId= INFO User attempting to sign In 
+2026-01-02 17:01:10,115 [wordconnectproject.WordConnectApp] userId= INFO User signed in successfully 
+2026-01-02 17:01:10,116 [wordconnectproject.WordConnectApp] userId= INFO User entered main game menu 
+2026-01-02 17:01:12,541 [wordconnectproject.WordConnectApp] userId= INFO User entered games menu 
+2026-01-02 17:01:15,262 [wordconnectproject.WordConnectApp] userId= INFO Game mode selected: 3 
+2026-01-02 17:01:15,263 [wordconnectproject.WordConnectApp] userId= INFO User entered main game menu 
+2026-01-02 17:01:16,518 [wordconnectproject.WordConnectApp] userId= INFO User logged out 
+2026-01-02 17:01:16,519 [wordconnectproject.WordConnectApp] userId= INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:01:17,852 [wordconnectproject.WordConnectApp] userId= INFO WordConnect application terminated 
+2026-01-02 17:19:27,975 [wordconnectproject.WordConnectApp] userId: INFO WordConnect application started 
+2026-01-02 17:19:28,324 [wordconnectproject.DatabaseConnector] userId: INFO Connection created 
+2026-01-02 17:19:28,472 [wordconnectproject.WordConnectApp] userId: INFO Word repository loaded successfully 
+2026-01-02 17:19:28,472 [wordconnectproject.WordConnectApp] userId: INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:19:32,166 [wordconnectproject.WordConnectApp] userId: INFO User attempting to sign In 
+2026-01-02 17:19:34,638 [wordconnectproject.WordConnectApp] userId: INFO User signed in successfully. UserID: 1 
+2026-01-02 17:19:34,638 [wordconnectproject.WordConnectApp] userId: INFO User entered main game menu 
+2026-01-02 17:19:56,908 [wordconnectproject.WordConnectApp] userId:[] INFO WordConnect application started 
+2026-01-02 17:19:57,211 [wordconnectproject.DatabaseConnector] userId:[] INFO Connection created 
+2026-01-02 17:19:57,367 [wordconnectproject.WordConnectApp] userId:[] INFO Word repository loaded successfully 
+2026-01-02 17:19:57,367 [wordconnectproject.WordConnectApp] userId:[] INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:20:00,635 [wordconnectproject.WordConnectApp] userId:[] WARN Invalid menu input entered (non-numeric value) 
+2026-01-02 17:20:04,520 [wordconnectproject.WordConnectApp] userId:[] INFO User attempting to sign In 
+2026-01-02 17:20:06,861 [wordconnectproject.WordConnectApp] userId:[] INFO User signed in successfully. UserID: 1 
+2026-01-02 17:20:06,862 [wordconnectproject.WordConnectApp] userId:[] INFO User entered main game menu 
+2026-01-02 17:22:36,823 [wordconnectproject.WordConnectApp] userId:[] INFO WordConnect application started 
+2026-01-02 17:22:37,138 [wordconnectproject.DatabaseConnector] userId:[] INFO Connection created 
+2026-01-02 17:22:37,281 [wordconnectproject.WordConnectApp] userId:[] INFO Word repository loaded successfully 
+2026-01-02 17:22:37,282 [wordconnectproject.WordConnectApp] userId:[] INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:22:40,350 [wordconnectproject.WordConnectApp] userId:[] INFO User attempting to sign In 
+2026-01-02 17:22:42,864 [wordconnectproject.WordConnectApp] userId:[] INFO User signed in successfully 
+2026-01-02 17:22:42,865 [wordconnectproject.WordConnectApp] userId:[] INFO User entered main game menu 
+2026-01-02 17:22:56,949 [wordconnectproject.WordConnectApp] userId: INFO WordConnect application started 
+2026-01-02 17:22:57,258 [wordconnectproject.DatabaseConnector] userId: INFO Connection created 
+2026-01-02 17:22:57,398 [wordconnectproject.WordConnectApp] userId: INFO Word repository loaded successfully 
+2026-01-02 17:22:57,398 [wordconnectproject.WordConnectApp] userId: INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:23:00,520 [wordconnectproject.WordConnectApp] userId: INFO User attempting to sign In 
+2026-01-02 17:23:03,294 [wordconnectproject.WordConnectApp] userId: INFO User signed in successfully 
+2026-01-02 17:23:03,294 [wordconnectproject.WordConnectApp] userId: INFO User entered main game menu 
+2026-01-02 17:26:45,670 [wordconnectproject.WordConnectApp] userId: INFO WordConnect application started 
+2026-01-02 17:26:45,981 [wordconnectproject.DatabaseConnector] userId: INFO Connection created 
+2026-01-02 17:26:46,162 [wordconnectproject.WordConnectApp] userId: INFO Word repository loaded successfully 
+2026-01-02 17:26:46,163 [wordconnectproject.WordConnectApp] userId: INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:30:58,891 [wordconnectproject.WordConnectApp] userId: INFO WordConnect application started 
+2026-01-02 17:30:59,231 [wordconnectproject.DatabaseConnector] userId: INFO Connection created 
+2026-01-02 17:30:59,374 [wordconnectproject.WordConnectApp] userId: INFO Word repository loaded successfully 
+2026-01-02 17:30:59,374 [wordconnectproject.WordConnectApp] userId: INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:31:03,543 [wordconnectproject.WordConnectApp] userId: INFO User attempting to sign In 
+2026-01-02 17:31:06,325 [wordconnectproject.WordConnectApp] userId: INFO User signed in successfully 
+2026-01-02 17:31:06,325 [wordconnectproject.WordConnectApp] userId: INFO User entered main game menu 
+2026-01-02 17:31:39,644 [wordconnectproject.WordConnectApp] userId: INFO WordConnect application started 
+2026-01-02 17:31:39,973 [wordconnectproject.DatabaseConnector] userId: INFO Connection created 
+2026-01-02 17:31:40,119 [wordconnectproject.WordConnectApp] userId: INFO Word repository loaded successfully 
+2026-01-02 17:31:40,120 [wordconnectproject.WordConnectApp] userId: INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:31:47,295 [wordconnectproject.WordConnectApp] userId: INFO User attempting to sign In 
+2026-01-02 17:31:51,674 [wordconnectproject.WordConnectApp] userId:1 INFO User signed in successfully 
+2026-01-02 17:31:51,674 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 17:32:56,626 [wordconnectproject.WordConnectApp] userId: INFO WordConnect application started 
+2026-01-02 17:32:56,943 [wordconnectproject.DatabaseConnector] userId: INFO Connection created 
+2026-01-02 17:32:57,095 [wordconnectproject.WordConnectApp] userId: INFO Word repository loaded successfully 
+2026-01-02 17:32:57,095 [wordconnectproject.WordConnectApp] userId: INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:33:17,680 [wordconnectproject.WordConnectApp] userId: INFO WordConnect application started 
+2026-01-02 17:33:17,989 [wordconnectproject.DatabaseConnector] userId: INFO Connection created 
+2026-01-02 17:33:18,125 [wordconnectproject.WordConnectApp] userId: INFO Word repository loaded successfully 
+2026-01-02 17:33:18,125 [wordconnectproject.WordConnectApp] userId: INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:33:28,720 [wordconnectproject.WordConnectApp] userId: INFO User attempting to sign In 
+2026-01-02 17:33:32,444 [wordconnectproject.WordConnectApp] userId:1 INFO User signed in successfully 
+2026-01-02 17:33:32,444 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 17:33:36,418 [wordconnectproject.WordConnectApp] userId:1 INFO User entered games menu 
+2026-01-02 17:34:01,521 [wordconnectproject.WordConnectApp] userId:1 INFO Game mode selected: 1 
+2026-01-02 17:34:01,521 [wordconnectproject.WordConnectApp] userId:1 INFO Find Missing Letter menu displayed 
+2026-01-02 17:34:05,270 [wordconnectproject.WordConnectApp] userId:1 INFO High Score viewed for game mode: 1 
+2026-01-02 17:34:05,270 [wordconnectproject.WordConnectApp] userId:1 INFO Find Missing Letter menu displayed 
+2026-01-02 17:34:11,851 [wordconnectproject.WordConnectApp] userId:1 INFO Game mode selected: 2 
+2026-01-02 17:34:11,852 [wordconnectproject.WordConnectApp] userId:1 INFO Scrabble game menu displayed 
+2026-01-02 17:34:15,649 [wordconnectproject.WordConnectApp] userId:1 INFO Game mode selected: 3 
+2026-01-02 17:34:15,649 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 17:34:17,515 [wordconnectproject.WordConnectApp] userId:1 INFO User logged out 
+2026-01-02 17:34:17,516 [wordconnectproject.WordConnectApp] userId: INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:34:26,747 [wordconnectproject.WordConnectApp] userId: INFO WordConnect application started 
+2026-01-02 17:34:27,085 [wordconnectproject.DatabaseConnector] userId: INFO Connection created 
+2026-01-02 17:34:27,239 [wordconnectproject.WordConnectApp] userId: INFO Word repository loaded successfully 
+2026-01-02 17:34:27,239 [wordconnectproject.WordConnectApp] userId: INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:34:48,353 [wordconnectproject.WordConnectApp] userId: INFO User attempting to sign In 
+2026-01-02 17:34:51,480 [wordconnectproject.WordConnectApp] userId:1 INFO User signed in successfully 
+2026-01-02 17:34:51,480 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 17:36:05,602 [wordconnectproject.WordConnectApp] userId: INFO WordConnect application started 
+2026-01-02 17:36:05,941 [wordconnectproject.DatabaseConnector] userId: INFO Connection created 
+2026-01-02 17:36:06,101 [wordconnectproject.WordConnectApp] userId: INFO Word repository loaded successfully 
+2026-01-02 17:36:06,101 [wordconnectproject.WordConnectApp] userId: INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:36:29,875 [wordconnectproject.WordConnectApp] userId: INFO New user registration attempt 
+2026-01-02 17:36:35,085 [wordconnectproject.WordConnectApp] userId: INFO User registered successfully 
+2026-01-02 17:36:35,085 [wordconnectproject.WordConnectApp] userId: INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:37:09,328 [wordconnectproject.WordConnectApp] userId: INFO User attempting to sign In 
+2026-01-02 17:37:11,908 [wordconnectproject.WordConnectApp] userId:1 INFO User signed in successfully 
+2026-01-02 17:37:11,909 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 17:37:15,812 [wordconnectproject.WordConnectApp] userId:1 INFO User entered games menu 
+2026-01-02 17:40:12,475 [wordconnectproject.WordConnectApp] userId: INFO WordConnect application started 
+2026-01-02 17:40:12,843 [wordconnectproject.DatabaseConnector] userId: INFO Connection created 
+2026-01-02 17:40:13,028 [wordconnectproject.WordConnectApp] userId: INFO Word repository loaded successfully 
+2026-01-02 17:40:13,029 [wordconnectproject.WordConnectApp] userId: INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:40:17,140 [wordconnectproject.WordConnectApp] userId: INFO User attempting to sign In 
+2026-01-02 17:40:19,838 [wordconnectproject.WordConnectApp] userId:1 INFO User signed in successfully 
+2026-01-02 17:40:19,838 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 17:40:26,790 [wordconnectproject.WordConnectApp] userId:1 INFO User entered games menu 
+2026-01-02 17:40:44,788 [wordconnectproject.WordConnectApp] userId:1 INFO Game mode selected: 1 
+2026-01-02 17:40:44,789 [wordconnectproject.WordConnectApp] userId:1 INFO Find Missing Letter menu displayed 
+2026-01-02 17:40:50,938 [wordconnectproject.WordConnectApp] userId:1 INFO High Score viewed for game mode: 1 
+2026-01-02 17:40:50,938 [wordconnectproject.WordConnectApp] userId:1 INFO Find Missing Letter menu displayed 
+2026-01-02 17:40:53,627 [wordconnectproject.WordConnectApp] userId:1 INFO Leaderboard viewed for game mode: 1 
+2026-01-02 17:40:53,627 [wordconnectproject.WordConnectApp] userId:1 INFO Find Missing Letter menu displayed 
+2026-01-02 17:41:01,462 [wordconnectproject.WordConnectApp] userId:1 INFO Game mode selected: 2 
+2026-01-02 17:41:01,463 [wordconnectproject.WordConnectApp] userId:1 INFO Scrabble game menu displayed 
+2026-01-02 17:41:03,642 [wordconnectproject.WordConnectApp] userId:1 INFO High Score viewed for game mode: 2 
+2026-01-02 17:41:03,643 [wordconnectproject.WordConnectApp] userId:1 INFO Scrabble game menu displayed 
+2026-01-02 17:41:05,152 [wordconnectproject.WordConnectApp] userId:1 INFO Leaderboard viewed for game mode: 2 
+2026-01-02 17:41:05,153 [wordconnectproject.WordConnectApp] userId:1 INFO Scrabble game menu displayed 
+2026-01-02 17:41:24,740 [wordconnectproject.WordConnectApp] userId:1 INFO Game mode selected: 3 
+2026-01-02 17:41:24,741 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 17:43:14,958 [wordconnectproject.WordConnectApp] userId: INFO WordConnect application started 
+2026-01-02 17:43:15,307 [wordconnectproject.DatabaseConnector] userId: INFO Connection created 
+2026-01-02 17:43:15,477 [wordconnectproject.WordConnectApp] userId: INFO Word repository loaded successfully 
+2026-01-02 17:43:15,478 [wordconnectproject.WordConnectApp] userId: INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:44:59,065 [wordconnectproject.WordConnectApp] userId:guest INFO WordConnect application started 
+2026-01-02 17:44:59,457 [wordconnectproject.DatabaseConnector] userId:guest INFO Connection created 
+2026-01-02 17:44:59,629 [wordconnectproject.WordConnectApp] userId:guest INFO Word repository loaded successfully 
+2026-01-02 17:44:59,629 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:45:03,221 [wordconnectproject.WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-02 17:45:06,147 [wordconnectproject.WordConnectApp] userId:1 INFO User signed in successfully 
+2026-01-02 17:45:06,147 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 17:45:07,808 [wordconnectproject.WordConnectApp] userId:1 INFO User logged out 
+2026-01-02 17:45:07,809 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:45:11,560 [wordconnectproject.WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-02 17:45:31,256 [wordconnectproject.WordConnectApp] userId:guest INFO WordConnect application started 
+2026-01-02 17:45:31,642 [wordconnectproject.DatabaseConnector] userId:guest INFO Connection created 
+2026-01-02 17:45:31,836 [wordconnectproject.WordConnectApp] userId:guest INFO Word repository loaded successfully 
+2026-01-02 17:45:31,836 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:45:35,732 [wordconnectproject.WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-02 17:45:41,556 [wordconnectproject.WordConnectApp] userId:1 INFO User signed in successfully 
+2026-01-02 17:45:41,556 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 17:45:43,795 [wordconnectproject.WordConnectApp] userId:1 INFO User logged out 
+2026-01-02 17:45:43,795 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:45:46,626 [wordconnectproject.WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-02 17:45:49,443 [wordconnectproject.WordConnectApp] userId:2 INFO User signed in successfully 
+2026-01-02 17:45:49,443 [wordconnectproject.WordConnectApp] userId:2 INFO User entered main game menu 
+2026-01-02 17:46:19,074 [wordconnectproject.WordConnectApp] userId:guest INFO WordConnect application started 
+2026-01-02 17:46:19,460 [wordconnectproject.DatabaseConnector] userId:guest INFO Connection created 
+2026-01-02 17:46:19,627 [wordconnectproject.WordConnectApp] userId:guest INFO Word repository loaded successfully 
+2026-01-02 17:46:19,628 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:46:22,592 [wordconnectproject.WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-02 17:46:25,139 [wordconnectproject.WordConnectApp] userId:1 INFO User signed in successfully 
+2026-01-02 17:46:25,139 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 17:46:26,255 [wordconnectproject.WordConnectApp] userId:1 INFO User entered games menu 
+2026-01-02 17:46:28,801 [wordconnectproject.WordConnectApp] userId:1 INFO Game mode selected: 3 
+2026-01-02 17:46:28,801 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 17:46:29,846 [wordconnectproject.WordConnectApp] userId:1 INFO User logged out 
+2026-01-02 17:46:29,846 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:46:34,176 [wordconnectproject.WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-02 17:46:36,908 [wordconnectproject.WordConnectApp] userId:2 INFO User signed in successfully 
+2026-01-02 17:46:36,909 [wordconnectproject.WordConnectApp] userId:2 INFO User entered main game menu 
+2026-01-02 17:47:02,919 [wordconnectproject.WordConnectApp] userId:2 INFO User Viewed his profile 
+2026-01-02 17:47:02,919 [wordconnectproject.WordConnectApp] userId:2 INFO User entered main game menu 
+2026-01-02 17:47:07,643 [wordconnectproject.WordConnectApp] userId:2 INFO User logged out 
+2026-01-02 17:47:07,643 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:47:11,552 [wordconnectproject.WordConnectApp] userId:guest INFO WordConnect application terminated 
+2026-01-02 17:52:33,943 [wordconnectproject.WordConnectApp] userId:%guest INFO WordConnect application started 
+2026-01-02 17:52:34,357 [wordconnectproject.DatabaseConnector] userId:%guest INFO Connection created 
+2026-01-02 17:52:34,528 [wordconnectproject.WordConnectApp] userId:%guest INFO Word repository loaded successfully 
+2026-01-02 17:52:34,529 [wordconnectproject.WordConnectApp] userId:%guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:53:01,094 [wordconnectproject.WordConnectApp] userId:guest INFO WordConnect application started 
+2026-01-02 17:53:01,496 [wordconnectproject.DatabaseConnector] userId:guest INFO Connection created 
+2026-01-02 17:53:01,685 [wordconnectproject.WordConnectApp] userId:guest INFO Word repository loaded successfully 
+2026-01-02 17:53:01,686 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:53:06,927 [wordconnectproject.WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-02 17:53:10,251 [wordconnectproject.WordConnectApp] userId:guest INFO User signed in successfully 
+2026-01-02 17:53:10,252 [wordconnectproject.WordConnectApp] userId:guest INFO User entered main game menu 
+2026-01-02 17:53:38,916 [wordconnectproject.WordConnectApp] userId:guest INFO WordConnect application started 
+2026-01-02 17:53:39,299 [wordconnectproject.DatabaseConnector] userId:guest INFO Connection created 
+2026-01-02 17:53:39,473 [wordconnectproject.WordConnectApp] userId:guest INFO Word repository loaded successfully 
+2026-01-02 17:53:39,474 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 17:53:46,420 [wordconnectproject.WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-02 17:53:48,980 [wordconnectproject.WordConnectApp] userId:guest INFO User signed in successfully 
+2026-01-02 17:53:48,980 [wordconnectproject.WordConnectApp] userId:guest INFO User entered main game menu 
+2026-01-02 17:56:41,284 [wordconnectproject.WordConnectApp] userId:%{userId} INFO WordConnect application started 
+2026-01-02 17:56:41,690 [wordconnectproject.DatabaseConnector] userId:%{userId} INFO Connection created 
+2026-01-02 17:56:41,860 [wordconnectproject.WordConnectApp] userId:%{userId} INFO Word repository loaded successfully 
+2026-01-02 17:56:41,861 [wordconnectproject.WordConnectApp] userId:%{userId} INFO Displaying Sign In / Sign Up menu 
+2026-01-02 18:01:02,310 [wordconnectproject.WordConnectApp] userId:%{userId} INFO WordConnect application started 
+2026-01-02 18:01:02,702 [wordconnectproject.DatabaseConnector] userId:%{userId} INFO Connection created 
+2026-01-02 18:01:02,867 [wordconnectproject.WordConnectApp] userId:%{userId} INFO Word repository loaded successfully 
+2026-01-02 18:01:02,867 [wordconnectproject.WordConnectApp] userId:%{userId} INFO Displaying Sign In / Sign Up menu 
+2026-01-02 18:01:24,772 [wordconnectproject.WordConnectApp] userId:%{userId} INFO User attempting to sign In 
+2026-01-02 18:01:27,526 [wordconnectproject.WordConnectApp] userId:%{userId} INFO User signed in successfully 
+2026-01-02 18:01:27,526 [wordconnectproject.WordConnectApp] userId:%{userId} INFO User entered main game menu 
+2026-01-02 18:01:40,838 [wordconnectproject.WordConnectApp] userId:guest INFO WordConnect application started 
+2026-01-02 18:01:41,240 [wordconnectproject.DatabaseConnector] userId:guest INFO Connection created 
+2026-01-02 18:01:41,411 [wordconnectproject.WordConnectApp] userId:guest INFO Word repository loaded successfully 
+2026-01-02 18:01:41,411 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 18:01:48,903 [wordconnectproject.WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-02 18:01:53,783 [wordconnectproject.WordConnectApp] userId:guest INFO User failed to sign In 
+2026-01-02 18:02:00,804 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 18:08:04,109 [wordconnectproject.WordConnectApp] userId:guest INFO WordConnect application started 
+2026-01-02 18:08:04,474 [wordconnectproject.DatabaseConnector] userId:guest INFO Connection created 
+2026-01-02 18:08:04,616 [wordconnectproject.WordConnectApp] userId:guest INFO Word repository loaded successfully 
+2026-01-02 18:08:04,617 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 18:10:09,916 [wordconnectproject.WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-02 18:10:11,687 [wordconnectproject.WordConnectApp] userId:guest INFO User failed to sign In 
+2026-01-02 18:10:13,685 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 18:10:16,464 [wordconnectproject.WordConnectApp] userId:guest TRACE User entered an invalid email format 
+2026-01-02 18:11:35,693 [wordconnectproject.WordConnectApp] userId:guest INFO WordConnect application started 
+2026-01-02 18:11:36,092 [wordconnectproject.DatabaseConnector] userId:guest INFO Connection created 
+2026-01-02 18:11:36,254 [wordconnectproject.WordConnectApp] userId:guest INFO Word repository loaded successfully 
+2026-01-02 18:11:36,254 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 18:14:47,466 [wordconnectproject.WordConnectApp] userId:guest WARN Invalid menu input entered (non-numeric value) 
+2026-01-02 18:15:55,495 [wordconnectproject.WordConnectApp] userId:guest INFO WordConnect application started 
+2026-01-02 18:15:55,883 [wordconnectproject.DatabaseConnector] userId:guest INFO Connection created 
+2026-01-02 18:15:56,046 [wordconnectproject.WordConnectApp] userId:guest INFO Word repository loaded successfully 
+2026-01-02 18:15:56,046 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 18:38:00,209 [wordconnectproject.WordConnectApp] userId:guest INFO WordConnect application started 
+2026-01-02 18:38:00,633 [wordconnectproject.DatabaseConnector] userId:guest INFO Connection created 
+2026-01-02 18:38:00,777 [wordconnectproject.WordConnectApp] userId:guest INFO Word repository loaded successfully 
+2026-01-02 18:38:00,777 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 18:40:35,122 [wordconnectproject.WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-02 18:40:37,060 [wordconnectproject.WordConnectApp] userId:guest TRACE User failed to sign In due to invalid username or password 
+2026-01-02 18:40:39,545 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 18:40:42,597 [wordconnectproject.WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-02 18:40:45,616 [wordconnectproject.WordConnectApp] userId:1 INFO User signed in successfully 
+2026-01-02 18:40:45,617 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 18:40:46,928 [wordconnectproject.WordConnectApp] userId:1 INFO User entered games menu 
+2026-01-02 18:40:47,690 [wordconnectproject.WordConnectApp] userId:1 INFO Game mode selected: 1 
+2026-01-02 18:40:47,690 [wordconnectproject.WordConnectApp] userId:1 INFO Find Missing Letter menu displayed 
+2026-01-02 18:40:48,468 [wordconnectproject.Game] userId:1 INFO Missing Letter Game Started 
+2026-01-02 18:40:48,474 [wordconnectproject.Game] userId:1 INFO Question is printed 
+2026-01-02 18:40:50,476 [wordconnectproject.Game] userId:1 INFO User Answer: lot 
+2026-01-02 18:40:50,478 [wordconnectproject.Game] userId:1 INFO User guessed the correct word 
+2026-01-02 18:40:50,478 [wordconnectproject.Game] userId:1 INFO Question is printed 
+2026-01-02 18:59:46,074 [wordconnectproject.WordConnectApp] userId:guest INFO WordConnect application started 
+2026-01-02 18:59:46,468 [wordconnectproject.DatabaseConnector] userId:guest INFO Connection created 
+2026-01-02 18:59:46,627 [wordconnectproject.WordConnectApp] userId:guest INFO Word repository loaded successfully 
+2026-01-02 18:59:46,628 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 19:05:39,028 [wordconnectproject.WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-02 19:05:43,446 [wordconnectproject.WordConnectApp] userId:1 INFO User signed in successfully 
+2026-01-02 19:05:43,446 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 19:05:46,383 [wordconnectproject.WordConnectApp] userId:1 INFO User Viewed his profile 
+2026-01-02 19:05:46,384 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 19:05:47,734 [wordconnectproject.WordConnectApp] userId:1 INFO User entered games menu 
+2026-01-02 19:05:49,319 [wordconnectproject.WordConnectApp] userId:1 INFO Game mode selected: 1 
+2026-01-02 19:05:49,319 [wordconnectproject.WordConnectApp] userId:1 INFO Find Missing Letter menu displayed 
+2026-01-02 19:05:50,655 [wordconnectproject.WordConnectApp] userId:1 INFO High Score viewed for game mode: 1 
+2026-01-02 19:05:50,655 [wordconnectproject.WordConnectApp] userId:1 INFO Find Missing Letter menu displayed 
+2026-01-02 19:05:51,868 [wordconnectproject.WordConnectApp] userId:1 INFO Leaderboard viewed for game mode: 1 
+2026-01-02 19:05:51,869 [wordconnectproject.WordConnectApp] userId:1 INFO Find Missing Letter menu displayed 
+2026-01-02 19:05:54,674 [wordconnectproject.WordConnectApp] userId:1 INFO Game mode selected: 2 
+2026-01-02 19:05:54,675 [wordconnectproject.WordConnectApp] userId:1 INFO Scrabble game menu displayed 
+2026-01-02 19:05:55,980 [wordconnectproject.WordConnectApp] userId:1 INFO High Score viewed for game mode: 2 
+2026-01-02 19:05:55,981 [wordconnectproject.WordConnectApp] userId:1 INFO Scrabble game menu displayed 
+2026-01-02 19:05:56,995 [wordconnectproject.WordConnectApp] userId:1 INFO Leaderboard viewed for game mode: 2 
+2026-01-02 19:05:56,995 [wordconnectproject.WordConnectApp] userId:1 INFO Scrabble game menu displayed 
+2026-01-02 19:06:00,125 [wordconnectproject.WordConnectApp] userId:1 INFO Game mode selected: 3 
+2026-01-02 19:06:00,126 [wordconnectproject.WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-02 19:06:01,841 [wordconnectproject.WordConnectApp] userId:1 INFO User logged out 
+2026-01-02 19:06:01,842 [wordconnectproject.WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 19:06:04,062 [wordconnectproject.WordConnectApp] userId:guest INFO WordConnect application terminated 
+2026-01-02 19:14:52,335 [WordConnectApp] userId:guest INFO WordConnect application started 
+2026-01-02 19:14:52,725 [DatabaseConnector] userId:guest INFO Connection created 
+2026-01-02 19:14:52,891 [WordConnectApp] userId:guest INFO Word repository loaded successfully 
+2026-01-02 19:14:52,891 [WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-02 19:14:57,622 [WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-02 19:15:01,952 [WordConnectApp] userId:1 INFO User signed in successfully 
+2026-01-02 19:15:01,952 [WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-05 03:43:40,494 [WordConnectApp] userId:guest INFO WordConnect application started 
+2026-01-05 03:43:40,779 [DatabaseConnector] userId:guest INFO Connection created 
+2026-01-05 03:43:40,905 [WordConnectApp] userId:guest INFO Word repository loaded successfully 
+2026-01-05 03:43:40,905 [WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-05 03:43:51,081 [WordConnectApp] userId:guest INFO User attempting to sign In 
+2026-01-05 03:43:53,548 [WordConnectApp] userId:1 INFO User signed in successfully 
+2026-01-05 03:43:53,549 [WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-05 03:43:55,071 [WordConnectApp] userId:1 INFO User Viewed his profile 
+2026-01-05 03:43:55,071 [WordConnectApp] userId:1 INFO User entered main game menu 
+2026-01-05 03:43:59,707 [WordConnectApp] userId:1 INFO User logged out 
+2026-01-05 03:43:59,708 [WordConnectApp] userId:guest INFO Displaying Sign In / Sign Up menu 
+2026-01-05 03:44:00,977 [WordConnectApp] userId:guest INFO WordConnect application terminated 
